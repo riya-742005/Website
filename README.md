@@ -1,4 +1,4 @@
-# 💕 Valentine's Day Website
+#
 
 A beautiful, interactive, multi-page Valentine's Day website with smooth animations, floating hearts, and a playful experience.
 
